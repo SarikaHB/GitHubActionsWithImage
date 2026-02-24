@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="GitHubActionsWithImage.Api/GitHubActionsWithImage.Api.csproj" />
+</Solution>
